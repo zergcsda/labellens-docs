@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — LabelLens</title>
+  <style>
+    :root { --bg: #0c100e; --surface: #141c18; --border: #23322a; --text: #f3f7f4; --muted: #9eb0a5; --accent: #22c55e; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7faf8; --surface: #ffffff; --border: #dfe8e2; --text: #0f1f16; --muted: #4b6154; --accent: #16a34a; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 36px; flex-wrap: wrap; gap: 12px; }
+    .brand { font-size: 1.15rem; font-weight: 700; text-decoration: none; color: var(--text); }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 18px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.94rem; }
+    nav a:hover { color: var(--text); }
+    h1 { font-size: 2rem; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); margin-bottom: 28px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">Label<span>Lens</span></a>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <h1>Support</h1>
+    <p class="lead">Need help with LabelLens or want to suggest an ingredient alias? Contact <a href="mailto:support@keepsub.com">support@keepsub.com</a>.</p>
+
+    <div class="card">
+      <h2>Why did an item show Yellow (Caution)?</h2>
+      <p>LabelLens uses a conservative safety approach. If the package includes cross-contamination language (such as “May contain” or “Processed in a facility”) or if lighting/print makes OCR text uncertain, LabelLens highlights it in yellow so you can inspect the physical label directly.</p>
+    </div>
+
+    <div class="card">
+      <h2>Does LabelLens replace medical advice?</h2>
+      <p>No. LabelLens is strictly an informational reading aid and not a medical device. For severe allergies, always read the original manufacturer label and consult a qualified healthcare professional.</p>
+    </div>
+
+    <div class="card">
+      <h2>How do I restore my Pro purchase or manage my subscription?</h2>
+      <p>Open LabelLens → Settings → Restore Purchases to restore your Pro access. To manage or cancel an annual subscription, open iOS Settings → Apple Account → Subscriptions.</p>
+    </div>
+
+    <div class="card">
+      <h2>Tips for best scanning accuracy</h2>
+      <p>Flatten curved packaging when possible, avoid harsh glare on glossy wrappers, and hold the camera steady so the ingredient text fills most of the frame.</p>
+    </div>
+
+    <footer>© 2026 LabelLens · <a href="mailto:support@keepsub.com">support@keepsub.com</a></footer>
+  </div>
+</body>
+</html>
